@@ -1,4 +1,2 @@
-Guides with Docker Compose
-
-* With Caddy (default)
-* With NGINX
+Docker Compose with Caddy (default)
+Docker Compose with nginx
