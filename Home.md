@@ -1,1 +1,0 @@
-Dockerfiles for Invoice Ninja
