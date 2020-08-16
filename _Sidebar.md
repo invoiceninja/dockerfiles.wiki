@@ -6,5 +6,5 @@
 * [Docker-only setup (no Docker Compose)](docker-only-setup)
 
 **[Docker Secrets](docker-secrets)**  
-**[Differences version 4 and 5](differences-version-4-5)**
+**[Differences version 4 and 5](differences-version-4-and-5)**
 **[Debugging](debugging)**
