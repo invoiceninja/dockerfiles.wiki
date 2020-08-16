@@ -1,6 +1,6 @@
-The following guides aims at a completly fresh install of Invoice Ninja with the [Caddy webserver](https://caddyserver.com/). The is no migration scenario covered.
+⚠️ The following guides aims at a completely fresh install of Invoice Ninja with the [Caddy webserver](https://caddyserver.com/). The is no migration scenario covered.
 
-⚠️ We especially provide and enforce a TLS setup here, as Caddy comes with automatic HTTPS. If you do not want this or have an already working setup with TLS then this setup might not be the right choice for you.
+We especially provide and enforce a TLS setup here, as Caddy comes with automatic HTTPS. If you do not want this or have an already working setup with TLS then this setup might not be the right choice for you.
 
 ## Table of content
 
