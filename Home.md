@@ -12,3 +12,7 @@ To install a 5.x version of Invoice Ninja you can use any of these tags:
 * `latest` - image name `invoiceninja/invoicenina`
 * `5` - image name `invoiceninja/invoicenina:5`
 * `5.0.13` - image name `invoiceninja/invoicenina:5.0.13`
+
+## Supported platforms
+
+The only supported platform is currently Linux x86_64. The ARM architecture is not supported.
