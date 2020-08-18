@@ -11,4 +11,4 @@ Make sure you also removed the hash `#` for `logo:` from the `volumes section`.
 
 ## Cronjobs for Invoice Ninja 5
 
-Currently there is no working solution available to run cronjobs in Docker for IN 5. We are working on that currently.
+Cronjobs are already configured. Enjoy! 🎉 
