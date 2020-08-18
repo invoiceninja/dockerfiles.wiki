@@ -8,4 +8,4 @@
 **[Cronjobs](cronjobs)**  
 **[Docker Secrets](docker-secrets)**  
 **[Differences version 4 and 5](differences-version-4-and-5)**
-**[Debugging](debugging)**
+**[Debugging](debugging-&-faq)**
