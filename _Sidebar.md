@@ -5,6 +5,7 @@
 * [Docker Compose with nginx](docker-compose-with-nginx)
 * [Docker-only setup (no Docker Compose, no webserver)](docker-only-setup)
 
+**[Cronjobs](cronjobs)**  
 **[Docker Secrets](docker-secrets)**  
 **[Differences version 4 and 5](differences-version-4-and-5)**
 **[Debugging](debugging)**
