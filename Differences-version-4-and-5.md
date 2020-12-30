@@ -3,7 +3,7 @@
 The amount and names of environment variables differ from version 4 to 5. 
 
 * [Environment variables version 4](https://github.com/invoiceninja/invoiceninja/blob/master/.env.example)
-* [Environment variables version 5](https://github.com/invoiceninja/invoiceninja/blob/v2/.env.example)
+* [Environment variables version 5](https://github.com/invoiceninja/invoiceninja/blob/v5-stable/.env.example)
 
 ### Examples
 
